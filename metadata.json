@@ -1,0 +1,7 @@
+{
+  "name": "Ecole Les Emeraudes",
+  "description": "Official website for Ecole Les Emeraudes in Morocco, covering Maternelle, Primaire, Collège, and Lycée levels with a vibrant and educational focus.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
