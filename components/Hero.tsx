@@ -2,7 +2,6 @@
 import React from 'react';
 import { ArrowRight, Play } from 'lucide-react';
 import { Page } from '../types';
-import heroVideo from '../images/IMG_9388.MOV';
 
 interface HeroProps {
   onNavigate: (page: Page) => void;
@@ -63,14 +62,11 @@ const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
 
         <div className="relative">
           <div className="absolute -inset-4 bg-gradient-to-tr from-[#FF007F] via-[#A4D100] to-[#00AEEF] rounded-[40px] blur-2xl opacity-10 rotate-3 animate-pulse"></div>
-          <video
-            src={heroVideo}
-            autoPlay
-            muted
-            loop
-            playsInline
-            className="rounded-[40px] shadow-2xl relative z-10 border-8 border-white object-cover aspect-square"
-          />
+          <iframe
+            src="https://drive.google.com/file/d/1Sv9j4ANUX3biTZ5Rur4NW0ppB7jUtv-1/preview"
+            className="rounded-[40px] shadow-2xl relative z-10 border-8 border-white object-cover aspect-square w-full h-full"
+            allow="autoplay"
+          ></iframe>
           {/* Decorative floating labels */}
           <div className="absolute -top-6 -right-6 bg-white p-4 rounded-2xl shadow-xl z-20 hidden lg:block animate-bounce-slow">
             <span className="text-[#FF9100] font-kids font-bold text-lg">Maternelle</span>
