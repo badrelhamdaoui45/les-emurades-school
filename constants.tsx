@@ -2,6 +2,7 @@
 import React from 'react';
 import { Page, LevelInfo, NavItem } from './types';
 import { Baby, BookOpen, GraduationCap, School } from 'lucide-react';
+import logo from './images/LOGO-1.png';
 
 export const COLORS = {
   pink: '#FF007F',
@@ -14,7 +15,7 @@ export const COLORS = {
 };
 
 // Updated to the correct path in the images folder
-export const LOGO_URL = 'images/LOGO-1.png';
+export const LOGO_URL = logo;
 
 export const LEVELS: LevelInfo[] = [
   {
