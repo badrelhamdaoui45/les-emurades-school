@@ -9,7 +9,7 @@ interface HeroProps {
 
 const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
   return (
-    <div className="relative min-h-[90vh] flex items-center pt-32 overflow-hidden bg-gradient-to-br from-blue-50 to-white">
+    <div className="relative min-h-[90vh] flex items-center pt-32 pb-32 overflow-hidden bg-gradient-to-br from-blue-50 to-white">
       {/* Abstract Background Shapes */}
       <div className="absolute top-20 -right-20 w-96 h-96 bg-pink-100 rounded-full blur-3xl opacity-60"></div>
       <div className="absolute bottom-10 -left-20 w-80 h-80 bg-lime-100 rounded-full blur-3xl opacity-60"></div>
@@ -63,9 +63,9 @@ const Hero: React.FC<HeroProps> = ({ onNavigate }) => {
         <div className="relative">
           <div className="absolute -inset-4 bg-gradient-to-tr from-[#FF007F] via-[#A4D100] to-[#00AEEF] rounded-[40px] blur-2xl opacity-10 rotate-3 animate-pulse"></div>
           <iframe
-            src="https://drive.google.com/file/d/1Sv9j4ANUX3biTZ5Rur4NW0ppB7jUtv-1/preview"
+            src="https://drive.google.com/file/d/1Sv9j4ANUX3biTZ5Rur4NW0ppB7jUtv-1/preview?autoplay=1&muted=1"
             className="rounded-[40px] shadow-2xl relative z-10 border-8 border-white object-cover aspect-square w-full h-full"
-            allow="autoplay"
+            allow="autoplay; encrypted-media"
           ></iframe>
           {/* Decorative floating labels */}
           <div className="absolute -top-6 -right-6 bg-white p-4 rounded-2xl shadow-xl z-20 hidden lg:block animate-bounce-slow">
