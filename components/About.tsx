@@ -1,6 +1,7 @@
 
 import React from 'react';
 import { Target, Heart, Award, Shield } from 'lucide-react';
+import aboutImage from '../images/slide-images/IMG_9039.jpg';
 
 const About: React.FC = () => {
   const values = [
@@ -36,10 +37,10 @@ const About: React.FC = () => {
           </div>
           <div className="relative">
             <div className="absolute -bottom-10 -left-10 w-48 h-48 bg-[#A4D100]/20 rounded-full blur-3xl"></div>
-            <img 
-              src="https://picsum.photos/id/2/800/800" 
-              alt="School building" 
-              className="rounded-[40px] shadow-2xl relative z-10"
+            <img
+              src={aboutImage}
+              alt="School building"
+              className="rounded-[40px] shadow-2xl relative z-10 w-full h-auto object-cover"
             />
             <div className="absolute -bottom-6 right-6 bg-white p-6 rounded-3xl shadow-xl z-20 border border-gray-100">
               <p className="text-3xl font-kids font-bold text-[#00AEEF]">100%</p>

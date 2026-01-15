@@ -14,7 +14,7 @@ export const COLORS = {
 };
 
 // Updated to the correct path in the images folder
-export const LOGO_URL = 'images/LOGO-1.png'; 
+export const LOGO_URL = 'images/LOGO-1.png';
 
 export const LEVELS: LevelInfo[] = [
   {

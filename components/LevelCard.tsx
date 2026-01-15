@@ -13,9 +13,9 @@ const LevelCard: React.FC<LevelCardProps> = ({ level }) => {
   return (
     <div className="group relative bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl transition-all border border-gray-100 transform hover:-translate-y-2">
       <div className="h-48 overflow-hidden">
-        <img 
-          src={level.image} 
-          alt={level.title} 
+        <img
+          src={level.image}
+          alt={level.title}
           className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
         />
       </div>
