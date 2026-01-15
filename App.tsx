@@ -8,6 +8,7 @@ import LevelCard from './components/LevelCard';
 import About from './components/About';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import VideoSection from './components/VideoSection';
 import { LEVELS } from './constants';
 import { Users, GraduationCap, Building2, Globe } from 'lucide-react';
 
@@ -117,6 +118,8 @@ const App: React.FC = () => {
                 </div>
               </div>
             </section>
+
+            <VideoSection />
 
             {/* Testimonials */}
             <section className="py-24 bg-white">
